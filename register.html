@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login and Signup</title>
+    <link rel="stylesheet" href="./css/forms.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+</head>
+<body>
+
+    <div class="wrapper">
+        <h1>Signup</h1>
+        <form action="#">
+            <input type="text" placeholder="Username" name="Username">
+            <input type="text" placeholder="Email" name="email">
+            <input type="text" placeholder="phone" name="phone">
+            <div class="gender">
+                <div>
+                    <input type="radio" name="gender" value="male">male
+                </div>
+                <div>
+                    <input type="radio" name="gender" value="male">female
+                </div>
+            </div>
+            Upload your image <input type="file" name="image">
+            <input type="password" placeholder="Password" name="password">
+            <input type="password" placeholder="Re-Enter Password" name="cpassword">
+            
+
+        </form>
+        <div class="terms">
+            <input type="checkbox" id="checkbox">
+            <label for="checkbox"> I agree to these <a href="#">Terms & Conditions</a></label>
+        </div>
+        <button type="submit">Signup</button>
+        <div class="member">
+            Already a member? <a href="./login.html">
+                Login Here
+            </a>
+            <div class="back to home">
+            <a href="./index.html">
+                Back to home
+            </a>
+        </div>
+
+    </div>
+    
+</body>
+</html>     

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- //////////navbar// //////////-->
+    <nav class="navbar">
+        <div class="logo">
+           <img src="./images/logo.jpg" alt="Logo" />
+        </div>
+        <div class="menu_open">
+            <i class="fas fa-bars"></i>
+
+        </div>
+
+        <ul class="links">
+            <div class="menu_close">
+                <i class="fas fa-times"></i>
+
+            </div>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="./index.html#blogs-container">Blogs</a></li>
+            <li><a href="./login.html">Login</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!--////////// //banner section////////// -->
+    <div class="slide-container">
+        <div class="slide">
+            <img src="./images/power.jpeg" alt="slide image">
+            <div class="caption">POWER</div>
+
+        </div>
+        <div class="slide">
+            <img src="./images/star.jpeg" alt="">
+            <div class="caption">STAR</div>
+
+        </div>
+        <div class="slide">
+            <img src="./images/pawan.jpeg" alt="">
+            <div class="caption">PAWAN</div>
+
+        </div>
+        <div class="slide">
+            <img src="./images/kalyan.jpeg" alt="">
+            <div class="caption">KALYAN</div>
+
+        </div>
+
+        <span class="arrow prev" onclick="controller(-1)">&#10094;</span>
+        <span class="arrow next" onclick="controller(1)">&#10095;</span>
+
+    </div>
+
+    <!--//////// //blogs section////////////// -->
+    <div class="blogs-container" id="blogs-container">
+
+        <div class="blogs">
+
+            <!-- <div class="heading"> -->
+            <h1>Blogs</h1>
+            <h4>A Journey Through the Movies</h4>
+            <!-- <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, porro officia recusandae
+                    consequuntur mollitia eius quo voluptate velit deleniti repellendus veniam veritatis amet obcaecati
+                    sequi error placeat beatae ducimus magni!</h3> -->
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="./images/blog1.jpeg" alt="">
+                <p class="tagline">Explore the pawan kalyan</p>
+                <h4 class="title">pawan:The real star.</h4>
+                <p class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, omnis.</p>
+                <a href="./single-blog.html">Read More</a>
+            </div>
+            <div class="card">
+                <img src="./images/blog2.jpeg" alt="">
+                <p class="tagline">Explore the mahesh babu</p>
+                <h4 class="title"> mahesh:The real hero</h4>
+                <p class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, omnis.
+                </p>
+                <a href="./single-blog.html">Read More</a>
+            </div>
+            <div class="card">
+                <img src="./images/blog3.jpeg" alt="">
+                <p class="tagline">Explore the Nandamuri tarak ramarao </p>
+                <h4 class="title">NTR:He is stylish</h4>
+                <p class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, omnis.
+                </p>
+                <a href="./single-blog.html">Read More</a>
+            </div>
+            <div class="card">
+                <img src="./images/blog4.jpeg" alt="">
+                <p class="tagline">Explore the Allu Arjun</p>
+                <h4 class="title">Arjun: He is very good dancer</h4>
+                <p class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, omnis.</p>
+                <a href="./single-blog.html">Read More</a>
+            </div>
+            <div class="card">
+                <img src="./images/blog5.jpeg" alt="">
+                <p class="tagline">Explore the Ram Charan</p>
+                <h4 class="title">Ram: He is handsome </h4>
+                <p class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, omnis.</p>
+                <a href="./single-blog.html">Read More</a>
+            </div>
+            <div class="card">
+                <img src="./images/blog6.jpeg" alt="">
+                <p class="tagline"> Explore the prabhas</p>
+                <h4 class="title">prabhas:Power full acting</h4>
+                <p class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, omnis.</p>
+                <a href="./single-blog.html">Read More</a>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- /////////footer section// -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="footer-col">
+                    <h4>PARTNERSHIP</h4>
+                    <ul>
+                        <li><a href="#">Websites</a></li>
+                        <li><a href="#">Social Media</a></li>
+                        <li><a href="#">Branding</a></li>
+                        <!-- <li><a href="#">Affiliate program</a></li> -->
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>ABOUT</h4>
+                    <ul>
+                        <li><a href="#">Our Why</a></li>
+                        <li><a href="#">Our Work</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <!-- <li><a href="#">Order status</a></li> -->
+                        <!-- <li><a href="#">Payment options</a></li> -->
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>SUPPORT</h4>
+                    <ul>
+                        <li><a href="#">Support Request</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <!-- <li><a href="#">Shoes</a></li> -->
+                        <!-- <li><a href="#">Dress</a></li> -->
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Follow us</h4>
+                    <div class="social-links">
+                        <a href="https://github.com/AKrishna45"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/krishna-a-43349635b"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/kitt._.uu"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        </div>
+
+
+        <script src="./js/script.js"></script>
+
+</body>
+
+</html>
+
+</body>
+
+</html>
